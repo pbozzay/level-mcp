@@ -1,7 +1,7 @@
 {
   "name": "level-mcp",
   "version": "0.1.0",
-  "description": "MCP server for the Level v2 REST API",
+  "description": "Unofficial MCP server for the Level.io RMM v2 REST API",
   "homepage": "https://github.com/pbozzay/level-mcp#readme",
   "bugs": {
     "url": "https://github.com/pbozzay/level-mcp/issues"
@@ -34,7 +34,13 @@
     "mcp",
     "model-context-protocol",
     "level",
-    "rmm"
+    "level-io",
+    "level-rmm",
+    "rmm",
+    "remote-monitoring-management",
+    "endpoint-management",
+    "msp",
+    "it-automation"
   ],
   "license": "MIT",
   "dependencies": {
