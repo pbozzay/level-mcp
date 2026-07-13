@@ -1,0 +1,49 @@
+{
+  "name": "level-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for the Level v2 REST API",
+  "homepage": "https://github.com/pbozzay/level-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/pbozzay/level-mcp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pbozzay/level-mcp.git"
+  },
+  "type": "module",
+  "bin": {
+    "level-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/copy-spec.mjs",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "spec:update": "node scripts/update-spec.mjs",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "level",
+    "rmm"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.29.0",
+    "ajv": "8.20.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "7.0.2",
+    "vitest": "4.1.10"
+  }
+}
