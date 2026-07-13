@@ -61,22 +61,6 @@ Use the absolute path to the built entry point. A typical MCP client configurati
 
 Restart the MCP client after changing its server configuration. Keep the configuration file private because it contains the API key.
 
-You can also run the published repository directly with `npx`:
-
-```json
-{
-  "mcpServers": {
-    "level": {
-      "command": "npx",
-      "args": ["--yes", "github:pbozzay/level-mcp"],
-      "env": {
-        "LEVEL_API_KEY": "your-api-key"
-      }
-    }
-  }
-}
-```
-
 ## Configuration
 
 | Environment variable | Required | Default | Purpose |
